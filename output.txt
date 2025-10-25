@@ -1,0 +1,49 @@
+
+Test cases ::
+
+case 1:
+
+Misspelled content - Shrlock Homes she is alays the wman
+
+Corrected One      - shrlock -> sherlock
+                     alays -> always, plays, alas, lays, allays
+                     wman -> man, woman
+
+case 2:
+
+Misspelled content - ear you gve your reasns
+
+Corrected One      - gve -> give, gave, eve, ave
+                     reasns -> reasons
+
+case 3:
+
+Misspelled content - she prpose to do with the photograph
+
+corrected one       -  prpose -> purpose, propose
+
+case 4:
+
+Misspelled content - I har he rumle of whels
+
+corrected one       - har -> had, her, has, war, far
+                      rumle -> rule, rumble
+                      whels -> wheels
+
+case 5:
+
+Misspelled content - e and a gil of fouteen
+
+corrected one      - gil -> girl, oil, gin, til, gilt
+                     fouteen -> fourteen
+
+
+
+
+
+
+
+
+
+                    
+                
